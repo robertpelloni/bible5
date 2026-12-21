@@ -71,3 +71,13 @@ bout's outcome the book's own outcome (the Lamb wins; the city
 descends; the river runs) — released under its given title with
 the parody framing on the release itself. Until then: staged,
 and honestly labeled as staged.
+
+## Generation authorization (Dec 21, 2026)
+
+Robert (main chat, Dec 21, 2026 ~04:18 EST): "please gen all
+bible2-4 content and spinoffs." bible5's generation is
+authorized by that directive. Its slot follows bible4 in the
+program's order (the spinoff works bible4's register, so it
+generates after the work whose register it borrows). Nothing
+here is generated until the slot arrives; the guardrails
+above stand unchanged.
