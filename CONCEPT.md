@@ -81,3 +81,15 @@ program's order (the spinoff works bible4's register, so it
 generates after the work whose register it borrows). Nothing
 here is generated until the slot arrives; the guardrails
 above stand unchanged.
+
+## Program-wide length ruling (Dec 21, 2026)
+
+**Program-wide length ruling (Robert, Dec 21, 2026 ~07:01 EST, verbatim): "great apply shorter rule to all bible2-4 works and other builds, make them all shorter"** — the shorter/tiered principle governs this
+work's production: minor units at the short band
+(~400–800 words), major units up to the halved band
+(~750–1,500 words); intensity over sprawl. Recorded
+here as this work's production standard, superseding
+any longer length assumption in its plan. Completed
+and published works (bible2, bible3 treatment) are
+NOT touched by this application — their shortening is
+Robert's separate decision, held at main.
