@@ -1,0 +1,73 @@
+# CONCEPT — bible5: trinitrilogy REVELATIONZ: jesus vs goku
+
+The founding note for **bible5**, staged Dec 21, 2026 under
+Robert's direction (main chat, Dec 21, 2026 ~02:15 EST, verbatim):
+
+> "bible 5: trinitrilogy REVELATIONZ: jesus vs goku"
+
+## The title, as given
+
+**trinitrilogy REVELATIONZ: jesus vs goku** — Robert's title and
+his coinage. "trinitrilogy" is his word, recorded verbatim: the
+line's own name for what it is — a trilogy-shaped escalation
+(trinity + trilogy + the drill) sitting on top of the ladder
+bible2 → bible2.5 → bible3 → bible4. No lane hand has respelled,
+re-cased, or explained it away. It stands as coined.
+
+## The concept
+
+A parodic successor in the **bible4 register**: the Revelation
+material — the seals, the trumpets, the beast, the last battle,
+the city descending — reimagined as a **shonen tournament
+climax**, staged as its title bout: **Jesus vs Goku**. The
+apocalypse recut as the final arc: power levels, transformations,
+the crowd of heaven watching the ring, the universe's fate on a
+single fight — Revelation's actual structure (escalating rounds
+of judgment, a champion who was slain standing as though alive,
+a final enemy, a world remade) mapped onto the tournament form
+that already, structurally, rhymes with it.
+
+## Standing in the line
+
+- bible2 — *The Holier Bible*: the disciplined corpus. COMPLETE.
+- bible2.5 — the 1,000× generation of bible2. COMPLETE.
+- bible3 — *The Holiest Bible 3*: the corpus × the NNT apparatus
+  at 10,000×. COMPLETE.
+- bible4 — *The Holiest Bible 4: 2HOLY4U*: the parodic
+  alternate-universe retelling at a trillion×. STAGED; its
+  generation is in the program's run order.
+- **bible5 — trinitrilogy REVELATIONZ: jesus vs goku**: the next
+  parodic step, scoped to Revelation alone and to the
+  tournament-climax form. **STAGED CONCEPT ONLY** — this note,
+  the README, and the builder prompt are the whole of it. No
+  content has been generated, and the program's generation order
+  already running is untouched by this staging.
+
+## Guardrails (carried from bible4, verbatim in force)
+
+- **Parody, openly.** bible5 is parody in the bible4 register —
+  it never claims scripture fidelity, and nothing in it is a
+  translation, a reduction, or a corpus text. The bible2 §3
+  fence is untouched by it: the disciplined corpus stands apart,
+  and this work lives downstream of it as commentary-shaped
+  fiction, labeled on its face.
+- **The third-party fact, recorded plainly:** Goku is a character
+  of *Dragon Ball* (Shueisha / Toei Animation / Bird Studio),
+  not Robert's and not the tradition's. The work's parody
+  framing is stated on its face; staging this concept is not a
+  rights clearance, and any eventual publication carries the
+  parody framing with it. Jesus, by contrast, is the tradition's
+  own figure, handled here in the same parodic register bible4
+  established.
+- bible4's remaining guardrails apply in kind: adult contexts
+  only for anything "sexy"; nothing sexual involving minors,
+  ever — not that a tournament arc asks for any.
+
+## What "complete" would mean (for the day its slot arrives)
+
+Revelation's full arc retold as the tournament climax — every
+round of the book present in the retelling's own terms, the
+bout's outcome the book's own outcome (the Lamb wins; the city
+descends; the river runs) — released under its given title with
+the parody framing on the release itself. Until then: staged,
+and honestly labeled as staged.
