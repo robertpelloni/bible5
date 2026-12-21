@@ -93,3 +93,5 @@ any longer length assumption in its plan. Completed
 and published works (bible2, bible3 treatment) are
 NOT touched by this application — their shortening is
 Robert's separate decision, held at main.
+
+**Condensation refinement (Robert, Dec 21, 2026 ~07:02 EST, verbatim): "however dont make them too short, just condense them as much as possible without losing too much"** — the governing principle is CONDENSATION, not a length target: cut sprawl, repetition, and padding as far as they go; a unit lands at whatever length full condensation gives it. The bands are the outer envelope, NOT a floor to force text down to. Nothing load-bearing is cut to hit a number: source events and order, the primitive mappings, kept disagreements and silences, and the apparatus/trivia substance all survive condensation.
