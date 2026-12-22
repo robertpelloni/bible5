@@ -28,5 +28,5 @@ work's generation waits for its own slot and Robert's word).
 
 bible2 (*The Holier Bible*, complete) → bible2.5 (complete) →
 bible3 (*The Holiest Bible 3*, complete) → bible4 (*The
-Holiest Bible 4: 2HOLY4U*, staged; generation in the program's
+Holierest Bible 4: 2HOLY4U*, staged; generation in the program's
 run order) → **bible5** (staged concept).

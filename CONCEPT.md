@@ -33,7 +33,7 @@ that already, structurally, rhymes with it.
 - bible2.5 — the 1,000× generation of bible2. COMPLETE.
 - bible3 — *The Holiest Bible 3*: the corpus × the NNT apparatus
   at 10,000×. COMPLETE.
-- bible4 — *The Holiest Bible 4: 2HOLY4U*: the parodic
+- bible4 — *The Holierest Bible 4: 2HOLY4U*: the parodic
   alternate-universe retelling at a trillion×. STAGED; its
   generation is in the program's run order.
 - **bible5 — trinitrilogy REVELATIONZ: jesus vs goku**: the next
